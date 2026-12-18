@@ -12,8 +12,10 @@ Electrical Engineer and Information Systems graduate with more than 28 years of 
 ## Education
 - **B.S., Electrical Engineering**, UNINTER (2022)
 - **B.S., Information Systems**, FPF (2009)
-- **Postgraduate specialization**, Railway Engineering, Maintenance Engineering and Executive Management of Metro and Railway Transport, UNIBF (2021)
-- **MBA**, Strategic Planning and Management, FGV (2012)
+- **Postgraduate specialization**, Railway Engineering, UniBF (2021)
+- **Postgraduate specialization**, Maintenance Engineering & Management, UniBF (2021)
+- **Executive MBA**, Metro & Railway Transportation Management, UniBF (2021)
+- **MBA**, Project Management, FGV (2012)
 - **MBA**, Strategic Planning, FACINTER (2010)
 
 ## Published conference papers (2026)
