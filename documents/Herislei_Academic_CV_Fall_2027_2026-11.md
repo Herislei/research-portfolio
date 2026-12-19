@@ -43,6 +43,12 @@ Responsible for 32 locomotives, 440 wagons and approximately 120 km of railway i
 **Usiminas — Earlier technical and maintenance roles** | Aug 1998–Sep 2020  
 Industrial maintenance, technical supervision, operational improvement and reliability work. Role-by-role chronology available on request.
 
+## Professional recognition
+- Usiminas Excellence Award — team engineering initiative.
+- Usiminas Applause Program — team engineering initiative.
+- Usiminas Safe Hands Program — Gold Recognition (Propagador Ouro), 2018, 2019 and 2020.
+- Usiminas Occupational Safety Recognition — IPN General Management, 2001.
+
 ## Selected methods and tools
 XAI and explainable ML; XGBoost; time-aware model evaluation; maintenance order text analytics; reliability engineering (RCA, FMEA, RCM); SAP PM/MM/PP; transparent indicators, Lean/PDCA and human-in-the-loop decision support.
 
