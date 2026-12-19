@@ -23,16 +23,18 @@ Electrical Engineer and Information Systems graduate with more than 27 years of 
 - **Pimentel, H. C.** (2026). Benchmarking ferroviário com dados públicos: um índice transparente de intensidade de uso e segurança para concessões brasileiras. *XX CNEG & XII INOVARSE Proceedings*, paper 23816. [DOI: 10.14488/cneg2026_cneg_pt_092_0738_23816](https://doi.org/10.14488/cneg2026_cneg_pt_092_0738_23816).
 - **Pimentel, H. C.** (2026). ENG-COPILOT: IA generativa com humano no circuito para decisões de engenharia e gestão sustentável de pessoas e processos. *XX CNEG & XII INOVARSE Proceedings*, paper 23817. [DOI: 10.14488/cneg2026_cneg_pt_090_0725_23817](https://doi.org/10.14488/cneg2026_cneg_pt_090_0725_23817).
 
-## Journal manuscripts — submitted (not accepted or published)
-- **IEEE Transactions on Reliability** — NASA C-MAPSS / remaining useful life prediction. Submitted November 2026.
-- **Transport Policy (Elsevier)** — MIGIC-Rail 2.0. Submitted October 2026.
-- **Revista do Serviço Público** — Transparência sobre Trilhos / ITFC. Submitted October 2026.
-- **RASS / ANPPREV** — Explainable-AI-assisted social-security mediation. Submitted October 2026.
+## Institutional research output
+- **Pimentel, H. C.** (2026). *Gestão inteligente da capacidade ferroviária no Brasil: MIGIC-Ferro 2.0 como arquitetura de política pública para eficiência, interoperabilidade e transformação digital*. Study, 15 pages, November 2026. [BNDES Digital Library](https://web.bndes.gov.br/bib/jspui/handle/1408/30948).
 
-*These are descriptive topics, not necessarily the exact submitted titles. Replace with exact manuscript titles after cross-checking submission receipts. Submission status is not equivalent to peer review or acceptance.*
+## Unpublished research manuscripts
+- NASA C-MAPSS / remaining useful life prediction.
+- MIGIC-Rail 2.0 — railway capacity and governance.
+- Transparência sobre Trilhos / ITFC.
+- Explainable-AI-assisted social-security mediation.
+- Energy for Entrepreneurship — electricity reliability and business entry in Brazil (2017–2025).
 
 ## Preprint
-- **Pimentel, H. C.** (2026). *Deployment-Aligned Evaluation with Temporal and Geographic Holdouts…* SSRN abstract ID 7538179. Preprint, not peer-reviewed journal publication.
+- **Pimentel, H. C.** (2026). *Deployment-Aligned Evaluation with Temporal and Geographic Holdouts…* [DOI: 10.2139/ssrn.7538179](https://doi.org/10.2139/ssrn.7538179). Preprint, not peer-reviewed journal publication.
 
 ## Professional experience
 **Usiminas — Maintenance Coordinator, Railway Assets** | Oct 2020–Present  
