@@ -36,7 +36,7 @@ Electrical Engineer and Information Systems graduate with more than 27 years of 
 
 ## Professional experience
 **Usiminas — Maintenance Coordinator, Railway Assets** | Oct 2020–Present  
-Responsible for 32 locomotives, 440 wagons and approximately 120 km of railway infrastructure. Managed maintenance strategy and reliability improvement initiatives. Internal operational outcomes reported across initiatives: +30% locomotive availability, −50% MTTR and −15% annual cost; figures require supporting internal records on request.
+Responsible for 32 locomotives, 440 wagons and approximately 120 km of railway infrastructure. Managed maintenance strategy and reliability improvement initiatives. Internal operational outcomes reported across initiatives: approximately 86% locomotive fleet availability, −50% MTTR and −15% annual cost; figures require supporting internal records on request.
 
 **Usiminas — Earlier technical and maintenance roles** | Aug 1998–Sep 2020  
 Industrial maintenance, technical supervision, operational improvement and reliability work. Role-by-role chronology available on request.
