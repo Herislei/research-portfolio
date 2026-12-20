@@ -254,6 +254,47 @@ footer a{color:#fff}
   </div>
 </section>
 
+<section id="reproducibility">
+  <div class="container">
+    <div class="section-head"><h2>Scientific Reproducibility &amp; Research Integrity</h2><p>Transparent computational workflows, deployment-aligned validation, traceable evidence and responsible scientific reporting.</p></div>
+    <div class="grid">
+      <article class="card span-12">
+        <h3>Open Research &amp; Reproducibility Package</h3>
+        <div class="meta">Public repository · Version 2.2 · September 2026</div>
+        <p><strong>Deployment-Aligned Evaluation with Temporal and Geographic Holdouts: A Cross-Case Empirical Study of Forecasting and Semantic Segmentation</strong></p>
+        <p>A documented computational workflow supporting empirical research on temporal forecasting, geographic generalization and reliable machine learning.</p>
+        <div class="grid" style="margin:16px 0">
+          <div class="span-6" style="background:var(--soft);padding:12px;border-radius:8px;color:var(--navy);font-weight:600">Python source code</div>
+          <div class="span-6" style="background:var(--soft);padding:12px;border-radius:8px;color:var(--navy);font-weight:600">Jupyter Notebook</div>
+          <div class="span-6" style="background:var(--soft);padding:12px;border-radius:8px;color:var(--navy);font-weight:600">Public datasets</div>
+          <div class="span-6" style="background:var(--soft);padding:12px;border-radius:8px;color:var(--navy);font-weight:600">Reproducibility controls</div>
+        </div>
+        <p><a href="https://github.com/Herislei/deployment-aligned-evaluation-v2.2" target="_blank" rel="noopener"><strong>View GitHub Repository →</strong></a> &nbsp;·&nbsp; <a href="https://doi.org/10.2139/ssrn.7538179" target="_blank" rel="noopener"><strong>Read SSRN Preprint →</strong></a></p>
+      </article>
+      <div class="span-12"><h3 style="color:var(--navy);margin:8px 0 0">Deployment-Aligned Validation Framework</h3></div>
+      <article class="card span-6">
+        <h3>Case Study 01 — Temporal Forecasting</h3><div class="meta">UCI Bike Sharing Dataset</div>
+        <svg viewBox="0 0 280 130" role="img" aria-label="Conceptual temporal separation diagram" style="width:100%;height:auto"><rect x="12" y="12" width="256" height="106" rx="5" fill="#f6f8fb"/><path d="M30 28 V95 H254" stroke="#9ca3af" fill="none"/><path d="M30 81 L43 62 L55 76 L68 46 L81 67 L94 38 L107 64 L120 48 L133 74 L146 42 L159 61 L172 31 L185 54" fill="none" stroke="#153a5b" stroke-width="2.3"/><path d="M185 54 L198 69 L211 39 L224 61 L237 32 L251 47" fill="none" stroke="#1f6f78" stroke-width="2.3" stroke-dasharray="4 3"/><path d="M185 20 V95" stroke="#b9852f" stroke-dasharray="3 3"/><text x="101" y="109" text-anchor="middle" font-size="10" fill="#153a5b">Historical data</text><text x="222" y="109" text-anchor="middle" font-size="10" fill="#1f6f78">Future holdout</text></svg>
+        <p class="small">Conceptual illustration of temporal separation; not observed data.</p><p>Evaluation on future observations to reduce temporal leakage and better reflect deployment conditions.</p>
+        <div class="result"><strong>Reported results:</strong> MAE 36.59 · RMSE 61.88</div>
+      </article>
+      <article class="card span-6">
+        <h3>Case Study 02 — Geographic Generalization</h3><div class="meta">Inria Aerial Image Labeling Dataset</div>
+        <svg viewBox="0 0 280 130" role="img" aria-label="Training Austin Chicago Kitsap, validation Tyrol-W, held-out evaluation Vienna" style="width:100%;height:auto"><rect x="8" y="8" width="264" height="114" rx="6" fill="#f6f8fb"/><rect x="18" y="17" width="150" height="52" rx="5" fill="#153a5b" fill-opacity=".12" stroke="#153a5b"/><text x="93" y="37" text-anchor="middle" font-size="11" font-weight="600" fill="#153a5b">Training</text><text x="93" y="53" text-anchor="middle" font-size="9" fill="#153a5b">Austin · Chicago · Kitsap</text><rect x="178" y="17" width="84" height="52" rx="5" fill="#1f6f78" fill-opacity=".12" stroke="#1f6f78"/><text x="220" y="37" text-anchor="middle" font-size="11" font-weight="600" fill="#1f6f78">Validation</text><text x="220" y="53" text-anchor="middle" font-size="9" fill="#1f6f78">Tyrol-W</text><rect x="18" y="80" width="244" height="32" rx="5" fill="#b9852f" fill-opacity=".12" stroke="#b9852f"/><text x="140" y="100" text-anchor="middle" font-size="11" font-weight="600" fill="#b9852f">Held-out evaluation — Vienna</text></svg>
+        <p class="small">Author-defined geographic dataset split.</p><p>Evaluation on an unseen city to investigate spatial generalization and distribution shift.</p>
+        <div class="result"><strong>Reported results:</strong> IoU 0.588 · Dice 0.716</div>
+      </article>
+      <div class="span-12"><h3 style="color:var(--navy);margin:8px 0 0">Research Integrity Principles</h3></div>
+      <article class="card span-6"><h3>Leakage-Aware Evaluation</h3><p>Temporal and geographic separation designed to reduce information leakage.</p></article>
+      <article class="card span-6"><h3>Documented Computational Workflow</h3><p>Public Python code, preserved notebook outputs and documented random-seed controls.</p></article>
+      <article class="card span-6"><h3>Data Transparency</h3><p>Public dataset identification and explicit disclosure of data-access restrictions.</p></article>
+      <article class="card span-6"><h3>Scientific Accountability</h3><p>Clear reporting of experimental limitations, publication status and future validation requirements.</p></article>
+      <article class="card span-12"><h3>Research Limitations &amp; Future Validation</h3><p>The current reproducibility package documents fixed experimental configurations. Exact original package versions were not archived. Future research will investigate multi-seed uncertainty, rotating geographic holdouts, alternative evaluation protocols and fully versioned computational environments. Independent reproduction is not claimed.</p><p>Industrial research involving proprietary operational data remains subject to confidentiality and data-access restrictions.</p></article>
+    </div>
+  </div>
+</section>
+
+
 
 
 <section id="manuscripts">
