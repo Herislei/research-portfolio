@@ -1,13 +1,13 @@
 # Herislei Coelho Pimentel — Academic CV (Fall 2027)
 
-**Updated:** 14 November 2026  
+**Updated:** 19 December 2026  
 **Research focus:** Trustworthy and Explainable AI · Reliability Engineering · Predictive Maintenance · Railway Asset Management · Human-in-the-Loop Decision Intelligence  
 **Location:** Ipatinga, Minas Gerais, Brazil  
 **Email:** herislei@gmail.com  
 [ORCID](https://orcid.org/0009-0001-0692-4015) · [Google Scholar](https://scholar.google.com/citations?user=dxKKHfEAAAAJ) · [Research Portfolio](https://herislei.github.io/research-portfolio/)
 
 ## Research profile
-Electrical Engineer and Information Systems graduate with more than 27 years of industrial experience in maintenance, railway reliability and asset management. Current interests include trustworthy and explainable AI, maintenance-demand forecasting, temporal and geographic model validation, digital twins, reliability-aware decision support and human oversight in critical infrastructure.
+Electrical Engineer and Information Systems graduate with 28+ years of industrial experience in maintenance, railway reliability and asset management. Current interests include trustworthy and explainable AI, maintenance-demand forecasting, temporal and geographic model validation, digital twins, reliability-aware decision support and human oversight in critical infrastructure.
 
 ## Education
 - **B.S., Electrical Engineering**, UNINTER (2022)
@@ -44,13 +44,12 @@ Electrical Engineer and Information Systems graduate with more than 27 years of 
 
 ## Unpublished research manuscripts
 - NASA C-MAPSS / remaining useful life prediction.
-- MIGIC-Rail 2.0 — railway capacity and governance.
 - Transparência sobre Trilhos / ITFC.
 - Explainable-AI-assisted social-security mediation.
 - Energy for Entrepreneurship — electricity reliability and business entry in Brazil (2017–2025).
 
 ## Preprint
-- **Pimentel, H. C.** (2026). *Deployment-Aligned Evaluation with Temporal and Geographic Holdouts…* [DOI: 10.2139/ssrn.7538179](https://doi.org/10.2139/ssrn.7538179). Preprint, not peer-reviewed journal publication.
+- **Pimentel, H. C.** (2026). *Deployment-Aligned Evaluation with Temporal and Geographic Holdouts: A Cross-Case Empirical Study of Forecasting and Semantic Segmentation* [DOI: 10.2139/ssrn.7538179](https://doi.org/10.2139/ssrn.7538179). Preprint, not peer-reviewed journal publication. [Public reproducibility repository v2.2](https://github.com/Herislei/deployment-aligned-evaluation-v2.2).
 
 ## Professional experience
 **Usiminas — Maintenance Coordinator, Railway Assets** | Oct 2020–Present  
@@ -60,8 +59,8 @@ Responsible for 32 locomotives, 440 wagons and approximately 120 km of railway i
 Industrial maintenance, technical supervision, operational improvement and reliability work. Role-by-role chronology available on request.
 
 ## Professional recognition
-- Usiminas Excellence Award — team engineering initiative.
-- Usiminas Applause Program — team engineering initiative.
+- Usiminas Excellence Award — team engineering initiative: Torpedo Railcar Structural Rehabilitation & Solar Lighting.
+- Usiminas Applause Program — team engineering initiative: Railway Rerailing Equipment Handling Device.
 - Usiminas Safe Hands Program — Gold Recognition (Propagador Ouro), 2018, 2019 and 2020.
 - Usiminas Occupational Safety Recognition — IPN General Management, 2001.
 
