@@ -84,6 +84,13 @@ footer a{color:#fff}
   nav,.actions{display:none} body{background:white} section{padding:28px 0}
   .card,.pub{box-shadow:none;break-inside:avoid} header{padding:28px 0}
 }
+
+header .strategic-actions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+header .strategic-actions .btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:64px;padding:10px 8px;font-size:.88rem;line-height:1.25;overflow-wrap:anywhere}
+header .strategic-actions .research-highlight{background:#1f6f78;border-color:#79a9af}
+header .strategic-actions .btn:hover{outline:2px solid rgba(255,255,255,.55);outline-offset:2px;text-decoration:none}
+header .strategic-actions .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:850px){header .strategic-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <link rel="author" href="https://orcid.org/0009-0001-0692-4015">
 <link rel="me" href="https://scholar.google.com/citations?hl=pt-BR&user=dxKKHfEAAAAJ">
@@ -98,12 +105,15 @@ footer a{color:#fff}
       <h1>Herislei Coelho Pimentel</h1>
       <p class="subtitle">Electrical Engineer and Information Systems graduate, with postgraduate training in Railway Engineering and Maintenance Engineering & Management, focused on reliable AI, railway asset intelligence, decision support, and critical infrastructure.</p>
       <p class="focus"><strong>Research interests:</strong> Trustworthy & Explainable AI • Reliability & Degradation Modeling • Human-in-the-Loop Decision Support • Digital Twins • Asset Management • Railway Systems • Critical Infrastructure.</p>
-      <div class="actions">
-        <a class="btn primary" href="#research">Selected Research</a>
-        <a class="btn" href="#manuscripts">Publications & Research</a>
+      <div class="actions strategic-actions">
+        <a class="btn primary" href="documents/Herislei_Pimentel_Academic_CV_Fall_2027.pdf">Academic CV</a>
+        <a class="btn" href="#research">Selected Research</a>
+        <a class="btn" href="#manuscripts">Publications &amp; Research</a>
+        <a class="btn research-highlight" href="research/research-themes.html">Explore my Research Themes</a>
         <a class="btn" href="https://doi.org/10.2139/ssrn.7538179" target="_blank" rel="noopener">SSRN Preprint</a>
-        <a class="btn" href="https://scholar.google.com/citations?hl=pt-BR&user=dxKKHfEAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn" href="https://scholar.google.com/citations?hl=pt-BR&amp;user=dxKKHfEAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
         <a class="btn" href="https://www.researchgate.net/profile/Herislei-Pimentel" target="_blank" rel="noopener">ResearchGate</a>
+        <a class="btn" href="https://orcid.org/0009-0001-0692-4015" target="_blank" rel="noopener">ORCID</a>
         <a class="btn" href="https://www.linkedin.com/in/herisleicoelhopimentel" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="mailto:herislei@gmail.com">Email</a>
       </div>
