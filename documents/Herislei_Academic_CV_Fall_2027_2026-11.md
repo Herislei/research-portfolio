@@ -16,6 +16,22 @@ Electrical Engineer and Information Systems graduate with more than 27 years of 
 - **MBA**, Project Management, FGV (2012)
 - **MBA**, Strategic Planning, FACINTER (2010)
 
+## Selected certifications and professional development
+- **GPRO Operations & Maintenance Essentials** — Urban Green Council, USA • December 2026. Certificate examination: 98% (49/50). Continuing education: 11 AIA LU/HSW, 11 GBCI, 11 PDH.
+- **Certified Lean Six Sigma Green Belt** — Star Global College of Workforce Development • December 2026. DMAIC and process improvement.
+- **Six Sigma Master Black Belt Proficiency — Gold Edition, with Distinction** — Science of Apps • December 2026. Knowledge assessment: 100% (25/25). Credential SOA-SSMB-G9KT-5T7Q. Proficiency assessment, not a project-based professional Master Black Belt certification.
+- **Industrial Development & Advanced Manufacturing** — United Nations Industrial Development Organization (UNIDO) • December 2026. Smart Manufacturing and Industry 4.0; Root Cause Analysis (RCA) and Corrective Action and Preventive Action (CAPA); Quality Management; Managing Innovation.
+- **Quality, Risk & Management Systems** — Bureau Veritas • December 2026. Short courses: ISO 9001:2026 — Impacts, Opportunities and Transition Readiness; Internal Auditing — Core Principles; Risk Management — Quality, Environment and Safety; Occupational Health and Safety Management Systems and NR-1; Management Systems Certification Process.
+- **Certification in Error Proofing Techniques** — Management & Strategy Institute • December 2026. Poka-Yoke; assessment score 93.33%.
+- **Energy & Decarbonization** — Building Energy Exchange • December 2026. Strategic Decarbonization Planning: RED Framework and Technical Solutions (1.5 AIA LU/HSW); Climate Mobilization Act Primer (0.5 AIA LU/HSW).
+- **AI Automation and AI Agents — Intensive Course** — Universidade Presbiteriana Mackenzie • December 2026. Continuing professional education.
+- **Industrial AI & AI Agents** — Instituto Infnet • 2026. IA Industrial na Prática; Desvendando Agentes de IA.
+- **Industrial Maintenance Competency Matrix** — ASSEAVA / ICRO Digital • September 2024. 16 hours of professional development.
+- **Plant Leadership Development Program (PDLP)** — Usiminas • 2025. Participation in leadership development.
+- **Performance Management** — Ibmec • December 2026. Professional development.
+- **Leadership Webinar** — FIA Business School • December 2026. Webinar participation.
+- **Additional Professional Development** — Star Global College of Workforce Development • December 2026. Certified Technical Writing Specialist; Certified Scrum Master (Scrum Master 2026); Supply Chain Fundamentals.
+
 ## Published conference papers (2026)
 - **Pimentel, H. C.** (2026). Previsão explicável da demanda de manutenção em locomotivas ferroviárias industriais com dados históricos de ordens SAP. *XX CNEG & XII INOVARSE Proceedings*, paper 23811. [DOI: 10.14488/cneg2026_cneg_pt_094_0748_23811](https://doi.org/10.14488/cneg2026_cneg_pt_094_0748_23811).
 - **Pimentel, H. C.** (2026). Priorização explicável de vagões ferroviários industriais: validação temporal com dados de manutenção SAP. *XX CNEG & XII INOVARSE Proceedings*, paper 23814. [DOI: 10.14488/cneg2026_cneg_pt_084_0683_23814](https://doi.org/10.14488/cneg2026_cneg_pt_084_0683_23814).
